@@ -25,12 +25,12 @@
     <repository>
       <id>nexus</id>
       <name>Internal Releases</name>
-      <url>http://dell-ubuntu/nexus3-postgres/repository/maven-releases</url>
+      <url>http://docker-nxrm:8081/repository/maven-releases</url>
     </repository>
     <snapshotRepository>
       <id>nexus</id>
       <name>Internal Snapshots</name>
-      <url>http://dell-ubuntu/nexus3-postgres/repository//maven-snapshots</url>
+      <url>http:/docker-nxrm:8081/repository/maven-snapshots</url>
     </snapshotRepository>	  
   </distributionManagement>
  
